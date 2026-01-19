@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+body { margin: 0; font-family: 'Arial', sans-serif; line-height: 1.6; }
+.logo {
+    font-size: 26;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #1a1a1a;
+    color: #d4af37; 
+}
+.nav-links { display: flex; list-style: none; gap: 20px; color: white; }
+
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('restaurant-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background-image: url(./bda3e7d064464cd7f2c9fc4b4ee5de38890ed225.jpg);
+}
+
+
+.dishes { padding: 50px; text-align: center; }
+.dish-grid {
+    display: flex;
+    flex-wrap: wrap; /* Hết chỗ tự xuống dòng */
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+.dish-grid img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover; 
+    border-radius: 15px;
+}
+
+
+.about {
+    background: #222;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+.about h2 { color: #d4af37; }
+
+.btn-yellow {
+    background: #d4af37;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+            margin: 0;
+            background-color: black;
+            color: aliceblue;
+            margin: 0px;
+            padding: 10px;
+            text-align: center;
+            font-size: 26;
+}
+</style>
+<body>
+    <nav class="navbar">
+    <h3 class="logo">Gourmet</h3>
+    <ul class="nav-links">
+        <li>Home</li>
+        <li>Menu</li>
+        <li>About</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Trải Nghiệm Ẩm Thực Đỉnh Cao</h1>
+        <p>Những món ăn tinh tế được chế biến từ nguyên liệu tươi ngon nhất.</p>
+        <button class="btn-yellow">Khám Phá Menu</button>
+    </div>
+</header>
+
+<section class="dishes">
+    <h2>Món Ăn Nổi Bật</h2>
+    <div class="dish-grid">
+        <img src="./download.jpg" alt="Món 1">
+        <img src="./download (1).jpg" alt="Món 2">
+        <img src="./download (2).jpg" alt="Món 3">
+        <img src=".//download (3).jpg" alt="Món 4">
+    </div>
+</section>
+
+<section class="about">
+    <h2>Về Chúng Tôi</h2>
+    <p>Nhà hàng Gourmet là nơi hội tụ của nghệ thuật ẩm thực và sự tinh tế. Với đội ngũ đầu bếp giàu kinh
+nghiệm và niềm đam mê bất tận, chúng tôi mang đến những món ăn không chỉ ngon miệng mà còn
+là một trải nghiệm thị giác và cảm xúc đáng nhớ..</p>
+</section>
+
+<footer>
+    <p>© 2025 Nhà Hàng Gourmet. Tất cả quyền được bảo lưu.</p>
+</footer>
+</body>
+</html>
